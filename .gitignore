@@ -1,0 +1,33 @@
+# Ignore compiled object files
+*.o
+*.obj
+*.lo
+*.la
+
+# Ignore static and shared libraries
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# Ignore executable binaries
+*.exe
+*.out
+*.app
+
+# Ignore build directories
+build/
+Debug/
+Release/
+cmake-build-debug/
+
+# Ignore IDE and editor files
+.vscode/
+*.swp
+*.swo
+*.tmp
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
